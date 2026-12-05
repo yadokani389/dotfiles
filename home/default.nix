@@ -12,7 +12,6 @@ let
         config.allowUnfree = true;
         overlays = [
           inputs.nur-yadokani.overlays.nur
-          inputs.niri-flake.overlays.niri
         ];
       };
     in
