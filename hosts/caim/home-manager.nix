@@ -32,7 +32,7 @@ username:
     stateVersion = "26.05";
 
     packages = with pkgs; [
-      nvtopPackages.intel
+      nvtop
       btop
     ];
 

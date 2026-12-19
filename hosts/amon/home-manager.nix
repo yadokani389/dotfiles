@@ -33,7 +33,7 @@ username:
     stateVersion = "26.05";
 
     packages = with pkgs; [
-      nvtopPackages.nvidia
+      nvtop
       btop-cuda
       sptlrx-ex
     ];
