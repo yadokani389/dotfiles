@@ -108,6 +108,17 @@ in
     ];
   };
 
+  programs = {
+    steam = {
+      enable = true;
+      remotePlay.openFirewall = true;
+      localNetworkGameTransfers.openFirewall = true;
+      extraCompatPackages = [
+        pkgs.proton-ge-bin
+      ];
+    };
+  };
+
   virtualisation.waydroid.enable = true;
 
   system.stateVersion = "26.05";
