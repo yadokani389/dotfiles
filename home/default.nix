@@ -12,6 +12,7 @@ let
         config.allowUnfree = true;
         overlays = [
           inputs.nur-yadokani.overlays.nur
+          (import ../overlays/xwayland-satellite.nix)
         ];
       };
     in

@@ -17,6 +17,7 @@ let
         };
         overlays = [
           inputs.nur-yadokani.overlays.nur
+          (import ../overlays/xwayland-satellite.nix)
         ];
       };
       inherit modules;
