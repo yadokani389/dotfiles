@@ -609,11 +609,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795331626,
-        "narHash": "sha256-l1ET/sucuMOznRNzkshW4NnQHqGpfQAeuid+eciZ1RM=",
+        "lastModified": 1798338819,
+        "narHash": "sha256-ymV2GAMuu3fAdDvwuSFFmiLSbi1MT6GacxHGMSuJ7l4=",
         "owner": "yadokani389",
         "repo": "nur-packages",
-        "rev": "f20692c5073c2cbd8bbabd99528ac3e48534cf04",
+        "rev": "650ce074083d19650beef56bb9b3891bfa0b3414",
         "type": "github"
       },
       "original": {

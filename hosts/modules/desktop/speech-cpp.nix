@@ -7,8 +7,8 @@
 let
   cfg = config.services.speech-cpp;
   model = pkgs.fetchurl {
-    url = "https://huggingface.co/sakasegawa/Haas-ja-v1.0-GGUF/resolve/6b965d5007ba780585de51549d57a8c1c0d67c7e/Haas-616M-ja-v1.0-Q8_0.gguf";
-    hash = "sha256-zV9gsvHEEUBLg/ykpl484wom2elRtqNGUp5l8idYr+s=";
+    url = "https://huggingface.co/sakasegawa/Haas-ja-v1.5-GGUF/resolve/ddee7137f2df76c246607664c136d2a29aba30a2/Haas-629M-ja-v1.5-Q8_0.gguf";
+    hash = "sha256-M+lp1mCef1EbK9rbvjJjDOhuxo8XnJ2O5RY50HrqKUs=";
   };
 in
 {
